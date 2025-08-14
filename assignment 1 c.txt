@@ -1,0 +1,228 @@
+#include <stdio.h>
+
+// 1. Add two numbers
+void add() {
+    int a, b, sum;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    sum = a + b;
+    printf("Sum: %d\n", sum);
+}
+
+// 2. Subtract two numbers
+void subtract() {
+    int a, b, diff;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    diff = a - b;
+    printf("Difference: %d\n", diff);
+}
+
+// 3. Multiply two numbers
+void multiply() {
+    int a, b, product;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    product = a * b;
+    printf("Product: %d\n", product);
+}
+
+// 4. Divide two numbers
+void divide() {
+    float a, b, quotient;
+    printf("Enter two numbers: ");
+    scanf("%f %f", &a, &b);
+    if (b != 0) {
+        quotient = a / b;
+        printf("Quotient: %.2f\n", quotient);
+    } else {
+        printf("Error: Division by zero!\n");
+    }
+}
+
+// 5. Add, multiply, subtract, and divide two numbers
+void calculations() {
+    int a, b, sum, diff, product;
+    float quotient;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    sum = a + b;
+    diff = a - b;
+    product = a * b;
+    quotient = (b != 0) ? (float)a / b : 0; // Handle division by zero
+
+    printf("Sum: %d, Difference: %d, Product: %d, Quotient: %.2f\n", sum, diff, product, quotient);
+}
+
+// 6. Convert hours into minutes
+void hoursToMinutes() {
+    int hours, minutes;
+    printf("Enter hours: ");
+    scanf("%d", &hours);
+    minutes = hours * 60;
+    printf("Minutes: %d\n", minutes);
+}
+
+// 7. Convert minutes into hours
+void minutesToHours() {
+    int minutes, hours;
+    printf("Enter minutes: ");
+    scanf("%d", &minutes);
+    hours = minutes / 60;
+    printf("Hours: %d\n", hours);
+}
+
+// 8. Convert dollars into Rs
+void dollarsToRs() {
+    float dollars, rs;
+    printf("Enter dollars: ");
+    scanf("%f", &dollars);
+    rs = dollars * 48;
+    printf("Rs: %.2f\n", rs);
+}
+
+// 9. Convert Rs into dollars
+void rsToDollars() {
+    float rs, dollars;
+    printf("Enter Rs: ");
+    scanf("%f", &rs);
+    dollars = rs / 48;
+    printf("Dollars: %.2f\n", dollars);
+}
+
+// 10. Convert dollars to pound
+void dollarsToPound() {
+    float dollars, rs, pounds;
+    printf("Enter dollars: ");
+    scanf("%f", &dollars);
+    rs = dollars * 48;
+    pounds = rs / 70; // 1 pound = 70 Rs
+    printf("Pounds: %.2f\n", pounds);
+}
+
+// 11. Convert grams into kg
+void gramsToKg() {
+    float grams, kg;
+    printf("Enter grams: ");
+    scanf("%f", &grams);
+    kg = grams / 1000;
+    printf("Kg: %.2f\n", kg);
+}
+
+// 12. Convert kgs into grams
+void kgToGrams() {
+    float kg, grams;
+    printf("Enter kg: ");
+    scanf("%f", &kg);
+    grams = kg * 1000;
+    printf("Grams: %.2f\n", grams);
+}
+
+// 13. Convert bytes into KB, MB and GB
+void bytesConvert() {
+    long bytes;
+    printf("Enter bytes: ");
+    scanf("%ld", &bytes);
+    printf("KB: %.2f, MB: %.2f, GB: %.2f\n", (float)bytes/1024, (float)bytes/(1024*1024), (float)bytes/(1024*1024*1024));
+}
+
+// 14. Convert Celsius into Fahrenheit
+void celsiusToFahrenheit() {
+    float c, f;
+    printf("Enter Celsius: ");
+    scanf("%f", &c);
+    f = (9.0/5.0) * c + 32;
+    printf("Fahrenheit: %.2f\n", f);
+}
+
+// 15. Convert Fahrenheit into Celsius
+void fahrenheitToCelsius() {
+    float f, c;
+    printf("Enter Fahrenheit: ");
+    scanf("%f", &f);
+    c = (5.0/9.0) * (f - 32);
+    printf("Celsius: %.2f\n", c);
+}
+
+// 16. Calculate interest
+void calculateInterest() {
+    float p, r, i;
+    printf("Enter Principal, Rate: ");
+    scanf("%f %f", &p, &r);
+    i = (p * r) / 100;
+    printf("Interest: %.2f\n", i);
+}
+
+// 17. Calculate area & perimeter of square
+void square() {
+    int side;
+    printf("Enter side length: ");
+    scanf("%d", &side);
+    printf("Area: %d, Perimeter: %d\n", side * side, 4 * side);
+}
+
+// 18. Calculate area & perimeter of rectangle
+void rectangle() {
+    int l, b;
+    printf("Enter length and breadth: ");
+    scanf("%d %d", &l, &b);
+    printf("Area: %d, Perimeter: %d\n", l * b, 2 * (l + b));
+}
+
+// 19. Calculate area of circle
+void circle() {
+    float r;
+    printf("Enter radius: ");
+    scanf("%f", &r);
+    printf("Area: %.2f\n", 3.14 * r * r);
+}
+
+// 20. Calculate area of triangle
+void triangle() {
+    float h, l;
+    printf("Enter height and base: ");
+    scanf("%f %f", &h, &l);
+    printf("Area: %.2f\n", (h * l) / 2);
+}
+
+// 21. Calculate net salary
+void netSalary() {
+    float gross, allowance, deduction, net;
+    printf("Enter gross salary: ");
+    scanf("%f", &gross);
+    allowance = gross * 0.10; // 10% allowance
+    deduction = gross * 0.03;  // 3% deduction
+    net = gross + allowance - deduction;
+    printf("Net Salary: %.2f\n", net);
+}
+
+// 22. Calculate net sales
+void netSales() {
+    float grossSales, net;
+    printf("Enter gross sales: ");
+    scanf("%f", &grossSales);
+    net = grossSales - (grossSales * 0.10); // 10% discount
+    printf("Net Sales: %.2f\n", net);
+}
+
+// 23. Calculate average of three subjects
+void averageOfSubjects() {
+    float a, b, c, avg;
+    printf("Enter three subjects scores: ");
+    scanf("%f %f %f", &a, &b, &c);
+    avg = (a + b + c) / 3;
+    printf("Average: %.2f, Total: %.2f\n", avg, a + b + c);
+}
+
+// 24. Swap two values
+void swapValues() {
+    int x, y, temp;
+    printf("Enter two values: ");
+    scanf("%d %d", &x, &y);
+    temp = x;
+    x = y;
+    y = temp;
+    printf("Swapped Values: %d %d\n", x, y);
+}
+
